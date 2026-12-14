@@ -1345,7 +1345,12 @@ html.dark-theme .footer {
 /* Google Authentication Button */
 
 
+
+/* Google Authentication Button */
+
+
 .google-button {
+  position: relative;
   width: 100%;
   min-height: 56px;
   display: flex;
@@ -1353,14 +1358,17 @@ html.dark-theme .footer {
   justify-content: center;
   padding: 0;
   border: none;
-  border-radius: 8px;
   background: transparent;
-  box-shadow: 0 0 0 1.5px #173F35;
-  transition: box-shadow 0.2s ease;
 }
 
-.google-button:hover {
-  box-shadow: 0 0 0 2px #173F35;
+.google-button::after {
+  content: '';
+  position: absolute;
+  inset: 8px 0 6px 2px;
+  border: 1.5px solid #173F35;
+  border-radius: 8px;
+  pointer-events: none;
+  z-index: 2;
 }
 
 .google-button > div {
