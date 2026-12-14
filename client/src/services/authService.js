@@ -9,6 +9,8 @@ export const register = (payload) => api.post('/auth/register', {
   email: payload.email.trim().toLowerCase(),
   password: payload.password,
 })
+export const googleLogin = (credential) =>
+  api.post('/auth/google', { credential })
 export const saveSession = ({ token, user }) => {
   if (!token || !user) throw new Error('Server returned an incomplete authentication response.')
   localStorage.setItem('pennypilot-token', token)
