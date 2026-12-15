@@ -115,16 +115,17 @@ export default function Login() {
         </div>
 
         <div className="google-button">
-          <GoogleLogin
-            onSuccess={handleGoogleSuccess}
-            onError={() => setError('Google sign-in was unsuccessful.')}
-            text="continue_with"
-            shape="rectangular"
-            theme="outline"
-            size="large"
-            width="350"
-          />
-        </div>
+  <GoogleLogin
+    onSuccess={handleGoogleSuccess}
+    onError={() => setError('Google sign-in was unsuccessful.')}
+    text="continue_with"
+    shape="rectangular"
+    theme="outline"
+    size="large"
+    width={350}
+    logo_alignment="left"
+  />
+</div>
 
         <p className="auth-switch">
           Need an account? <Link to="/register">Create one</Link>
