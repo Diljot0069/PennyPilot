@@ -142,7 +142,7 @@ export default function Register() {
     shape="rectangular"
     theme="outline"
     size="large"
-    width={300}
+    width={350}
     logo_alignment="left"
   />
 </div>
