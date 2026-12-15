@@ -134,7 +134,7 @@ export default function Register() {
           <span>OR</span>
         </div>
 
-        <div className="google-button">
+       <div className="google-button">
   <GoogleLogin
     onSuccess={handleGoogleSuccess}
     onError={() => setError('Google sign-in was unsuccessful.')}
@@ -143,6 +143,7 @@ export default function Register() {
     theme="outline"
     size="large"
     width="350"
+    logo_alignment="left"
   />
 </div>
 
