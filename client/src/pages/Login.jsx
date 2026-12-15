@@ -122,7 +122,7 @@ export default function Login() {
     shape="rectangular"
     theme="outline"
     size="large"
-    width={350}
+    width={300}
     logo_alignment="left"
   />
 </div>
